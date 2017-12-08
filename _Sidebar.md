@@ -6,7 +6,7 @@
 
     * [user research](https://github.com/NatalieLarsson/designsystem/wiki/user-research)
     
-    *[UX KIT](https://github.com/NatalieLarsson/designsystem/wiki/UX-KIT)
+    *v [UX KIT](https://github.com/NatalieLarsson/designsystem/wiki/UX-KIT)
 
 
 
